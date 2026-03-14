@@ -1,0 +1,121 @@
+# -------------------------
+
+# Python
+
+# -------------------------
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Compiled extensions
+
+*.so
+
+# Distribution / packaging
+
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# -------------------------
+
+# Virtual Environments
+
+# -------------------------
+
+venv/
+.env/
+env/
+.venv/
+
+# -------------------------
+
+# Environment Variables
+
+# -------------------------
+
+.env
+.env.*
+
+# -------------------------
+
+# Logs
+
+# -------------------------
+
+*.log
+
+# -------------------------
+
+# Databases
+
+# -------------------------
+
+*.sqlite3
+*.db
+
+# -------------------------
+
+# IDEs & Editors
+
+# -------------------------
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# -------------------------
+
+# OS Files
+
+# -------------------------
+
+.DS_Store
+Thumbs.db
+
+# -------------------------
+
+# Testing / Coverage
+
+# -------------------------
+
+.coverage
+htmlcov/
+.pytest_cache/
+
+# -------------------------
+
+# Mypy / Ruff / Lint
+
+# -------------------------
+
+.mypy_cache/
+.ruff_cache/
+
+# -------------------------
+
+# Jupyter
+
+# -------------------------
+
+.ipynb_checkpoints
+
+# -------------------------
+
+# Node (if frontend later)
+
+# -------------------------
+
+node_modules/
+
+# -------------------------
+
+# Docker
+
+# -------------------------
+
+*.env.docker
+docker-compose.override.yml
